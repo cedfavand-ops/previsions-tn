@@ -28,9 +28,9 @@
       "#ee1100"
     ],
     "nom": "Tn Vercors",
-    "date": "20261205",
-    "vmin": -8.0,
-    "vmax": 3.9
+    "date": "20261206",
+    "vmin": -9.9,
+    "vmax": 3.5
   },
   "tn_bagnols": {
     "lat_min": 43.6,
