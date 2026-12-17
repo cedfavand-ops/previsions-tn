@@ -1,100 +1,100 @@
 {
-  "date_prevision": "2026-12-16",
+  "date_prevision": "2026-12-17",
   "stations": [
     {
       "station": "Darbounouse",
-      "tn_predite": -1.0,
-      "tn_arome": 4.7,
+      "tn_predite": 2.5,
+      "tn_arome": 3.3,
       "reference": false
     },
     {
       "station": "Oscence",
-      "tn_predite": 2.4,
-      "tn_arome": 5.1,
+      "tn_predite": 3.9,
+      "tn_arome": 5.5,
       "reference": false
     },
     {
       "station": "Chaud_Clapier",
-      "tn_predite": 0.5,
-      "tn_arome": 1.6,
+      "tn_predite": 2.0,
+      "tn_arome": 2.4,
       "reference": false
     },
     {
       "station": "Meaudre",
-      "tn_predite": 0.2,
-      "tn_arome": 4.2,
+      "tn_predite": 3.9,
+      "tn_arome": 5.5,
       "reference": false
     },
     {
       "station": "Lans_en_Vercors",
-      "tn_predite": 0.5,
-      "tn_arome": 3.2,
+      "tn_predite": 4.1,
+      "tn_arome": 5.2,
       "reference": false
     },
     {
       "station": "Engins",
-      "tn_predite": 3.3,
-      "tn_arome": 4.6,
+      "tn_predite": 5.2,
+      "tn_arome": 6.1,
       "reference": false
     },
     {
       "station": "Rochechinard",
-      "tn_predite": 7.0,
-      "tn_arome": 7.2,
+      "tn_predite": 8.3,
+      "tn_arome": 8.3,
       "reference": false
     },
     {
       "station": "Peyrus",
-      "tn_predite": 9.0,
-      "tn_arome": 9.2,
+      "tn_predite": 9.6,
+      "tn_arome": 9.7,
       "reference": false
     },
     {
       "station": "Saint_Julien_en_Quint",
-      "tn_predite": 2.2,
-      "tn_arome": 4.1,
+      "tn_predite": 5.2,
+      "tn_arome": 6.1,
       "reference": false
     },
     {
       "station": "Marignac_en_Diois",
-      "tn_predite": 3.3,
-      "tn_arome": 4.2,
+      "tn_predite": 6.4,
+      "tn_arome": 6.7,
       "reference": false
     },
     {
       "station": "Chatillon_Archiane",
-      "tn_predite": 2.2,
-      "tn_arome": 3.7,
+      "tn_predite": 4.1,
+      "tn_arome": 5.3,
       "reference": false
     },
     {
       "station": "Chapelle_village",
-      "tn_predite": 4.4,
-      "tn_arome": 5.9,
+      "tn_predite": 6.6,
+      "tn_arome": 7.3,
       "reference": false
     },
     {
       "station": "Col_Rousset",
-      "tn_predite": 2.7,
-      "tn_arome": 3.5,
+      "tn_predite": 3.6,
+      "tn_arome": 4.2,
       "reference": false
     },
     {
       "station": "Chichilianne",
-      "tn_predite": 4.5,
-      "tn_arome": 4.5,
+      "tn_predite": 3.6,
+      "tn_arome": 3.6,
       "reference": true
     },
     {
       "station": "Rochefort_Samson",
-      "tn_predite": 8.0,
-      "tn_arome": 8.0,
+      "tn_predite": 9.7,
+      "tn_arome": 9.7,
       "reference": true
     },
     {
       "station": "Crete_Moucherolle",
-      "tn_predite": -0.5,
-      "tn_arome": -0.5,
+      "tn_predite": -1.0,
+      "tn_arome": -1.0,
       "reference": true
     },
     {
@@ -105,19 +105,19 @@
     },
     {
       "station": "Varces",
-      "tn_predite": 4.5,
-      "tn_arome": 4.5,
+      "tn_predite": 5.8,
+      "tn_arome": 5.8,
       "reference": true
     },
     {
       "station": "Saint_Martin_Heres",
-      "tn_predite": 5.8,
-      "tn_arome": 5.8,
+      "tn_predite": 6.9,
+      "tn_arome": 6.9,
       "reference": true
     }
   ],
-  "nuages": 43.8,
-  "indice_inversion": 0.5,
-  "tn_crete": -0.5,
-  "tn_taf_min": -1.0
+  "nuages": 71.7,
+  "indice_inversion": -3.0,
+  "tn_crete": -1.0,
+  "tn_taf_min": 2.0
 }
